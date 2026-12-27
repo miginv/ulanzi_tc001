@@ -12,7 +12,7 @@ import time
 import network
 import ubinascii
 
-OTA_BASE = "https://raw.githubusercontent.com/miginv/marcador_partidos/main/ota/tc001/"
+OTA_BASE = "https://raw.githubusercontent.com/miginv/ulanzi_tc001/main/"
 OTA_VERSION_FILE = "ota_version.txt"
 ICONS_PENDIENTES = "icons_pendientes.txt"
 # iconos que manda auto_power: se tienen siempre en /ICONS
