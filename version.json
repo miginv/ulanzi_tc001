@@ -1,0 +1,22 @@
+{
+  "version": "1.0.2",
+  "files": [
+    "my_display.py",
+    "my_server.py",
+    "my_network.py",
+    "boot.py",
+    "hw_tc001.py",
+    "ajustes_tc001.py",
+    "marcador_disp.py",
+    "marcador_fbm.py",
+    "modo_fbm.py",
+    "mensajes_tc001.py",
+    "mensajes_remotos.py",
+    "pub_marcador.py",
+    "fbm_http.py",
+    "wifi_portal.py",
+    "font_narrow.py",
+    "awtrix_font.py",
+    "awtrix_font_8px.py"
+  ]
+}

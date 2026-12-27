@@ -1,0 +1,14 @@
+# Datos y secretos del aparato (NO subir)
+config.json
+ajustes_tc001.json
+estado.json
+partidos.json
+pospuestos.json
+mensajes_remotos.json
+modo.txt
+icons_pendientes.txt
+ota_version.txt
+fw_version.txt
+*.rgb
+__pycache__/
+*.pyc
